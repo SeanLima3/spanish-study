@@ -1771,6 +1771,466 @@
   "es-bastante-buena::good-enough": [
    "Es bastante buena",
    "it’s pretty good"
+  ],
+  "la-caja::box": [
+   "La caja",
+   "box / cash register"
+  ],
+  "sombra::shade": [
+   "La sombra",
+   "shade"
+  ],
+  "algun-alguno-a-algunos-as::any-usually-in-question-form-some": [
+   "Algún / alguno(a) / algunos(as)",
+   "some / any (often in questions)"
+  ],
+  "salir-bien-mal-ir-bien-mal::it-s-coming-out-well-turning-well": [
+   "Salir bien / mal · ir bien / mal",
+   "to turn out well / badly"
+  ],
+  "bolsillo::pocket": [
+   "El bolsillo",
+   "pocket"
+  ],
+  "tener-mala-cara::you-have-a-negative-expression-on-your-face": [
+   "Tener mala cara",
+   "to look bad (sick or upset)"
+  ],
+  "equivocacion::mistake": [
+   "La equivocación",
+   "mistake"
+  ],
+  "equivocarse::to-be-wrong": [
+   "Equivocarse",
+   "to be wrong / to make a mistake"
+  ],
+  "a-athenas-no-le-encanta-concinar-ni-lo-odia::athenas-doesn-t-love-cooking-nor-hates-it": [
+   "A Athenas no le encanta cocinar ni lo odia",
+   "Athenas doesn’t love cooking, nor hates it"
+  ],
+  "concinera::cook-person": [
+   "La cocinera",
+   "cook (person)"
+  ],
+  "premio::prize": [
+   "El premio",
+   "prize"
+  ],
+  "pantalones::pants": [
+   "Los pantalones",
+   "pants"
+  ],
+  "las-sandalias::sandels": [
+   "Las sandalias",
+   "sandals"
+  ],
+  "alungas-veces::some-times": [
+   "Algunas veces",
+   "sometimes"
+  ],
+  "la-sudadera-con-capucha::zip-up-jacket-with-a-hood": [
+   "La sudadera (con capucha)",
+   "sweatshirt (hoodie)"
+  ],
+  "ansiedad::anxiety": [
+   "La ansiedad",
+   "anxiety"
+  ],
+  "almacen::large-store-costco-ikea": [
+   "El almacén",
+   "warehouse store (Costco / IKEA)"
+  ],
+  "dependiente::dependent-sales-person": [
+   "Dependiente",
+   "dependent / salesperson"
+  ],
+  "maria-es-una-mujer-dependiente::maria-is-an-independent-woman": [
+   "María es una mujer independiente",
+   "María is an independent woman"
+  ],
+  "carlos-es-dependiente-en-una-tienda::carlos-is-a-salesman-in-a-store": [
+   "Carlos es dependiente en una tienda",
+   "Carlos is a salesperson in a store"
+  ],
+  "en-que-puedo-ayudarle::how-can-i-help-you": [
+   "¿En qué puedo ayudarle?",
+   "how can I help you?"
+  ],
+  "veo-en-el-sitio-web-que-ustedes-tienen-grande-rebajas::i-see-on-the-website-that-you-have-a-big-sale": [
+   "Veo en el sitio web que ustedes tienen grandes rebajas",
+   "I see on the website that you have big sales"
+  ],
+  "en-su-seccion-de-ropa-para-hombres::in-the-mens-clothing-section": [
+   "En su sección de ropa para hombres",
+   "in your men’s clothing section"
+  ],
+  "varias::various": [
+   "Varios / varias",
+   "several / various"
+  ],
+  "todo-esta-en-liquidacion::everything-is-on-clearance": [
+   "Todo está en liquidación",
+   "everything is on clearance"
+  ],
+  "que-desea-usted::what-do-you-want-more-formal-than-querer": [
+   "¿Qué desea usted?",
+   "what would you like? (formal)"
+  ],
+  "estilos::styles": [
+   "Los estilos",
+   "styles"
+  ],
+  "es-por-eso-que-no-salgo-de-mi-casa::that-s-why-i-don-t-leave-my-hosue": [
+   "Es por eso que no salgo de mi casa",
+   "that’s why I don’t leave my house"
+  ],
+  "el-precio-baja::the-price-lowers": [
+   "El precio baja",
+   "the price goes down"
+  ],
+  "poner-la-tele::turn-the-tv-on": [
+   "Poner la tele",
+   "turn on the tv"
+  ],
+  "encender::to-turn-on-lights-only-ir-enciendo": [
+   "Encender",
+   "to turn on (lights) (e→ie: enciendo)"
+  ],
+  "abajo::downstairs": [
+   "Abajo",
+   "downstairs / below"
+  ],
+  "arriba::upstairs": [
+   "Arriba",
+   "upstairs / above"
+  ],
+  "que-tal::what-s-up-what-about": [
+   "¿Qué tal…?",
+   "how about…? / what’s up?"
+  ],
+  "este-es-una-verdadera-ganga::this-is-the-real-deal": [
+   "Esta es una verdadera ganga",
+   "this is a real bargain"
+  ],
+  "una-camisa-de-algodon::this-is-a-cotton-shirt": [
+   "Una camisa de algodón",
+   "a cotton shirt"
+  ],
+  "diseno-color::design-and-then-color": [
+   "Diseño + color",
+   "describe the design, then the color (camisa de rayas rojas)"
+  ],
+  "aceptan-tarjetas-de-credito::do-you-accept-credit-cards": [
+   "¿Aceptan tarjetas de crédito?",
+   "do you accept credit cards?"
+  ],
+  "puedo-pagar-en-efectivo::can-i-pay-in-cash": [
+   "¿Puedo pagar en efectivo?",
+   "Can I pay in cash?"
+  ],
+  "dondequiera::where-ever": [
+   "Dondequiera",
+   "wherever"
+  ],
+  "no-puedo-creer-tan-facil-viajar-es-en-europa::i-can-t-believe-how-easy-it-is-to-travel-in-europe": [
+   "No puedo creer lo fácil que es viajar en Europa",
+   "I can’t believe how easy it is to travel in europe"
+  ],
+  "sudadera-con-capucha::sweatshirt-with-hoodie": [
+   "La sudadera (con capucha)",
+   "sweatshirt (hoodie)"
+  ],
+  "estar-en-rebaja::on-sale": [
+   "Estar en rebaja",
+   "to be on sale"
+  ],
+  "probarse::to-try-on-oneself": [
+   "Probarse",
+   "to try on (clothes)"
+  ],
+  "me-permite-probar-estos-zapatos::do-you-allow-me-to-try-these-shoes": [
+   "¿Me permite probarme estos zapatos?",
+   "may I try on these shoes?"
+  ],
+  "calzar::to-wear-shoes-i-wear-size-shoe": [
+   "Calzar",
+   "to wear (a shoe size): calzo un ___ = I wear a size ___"
+  ],
+  "todavia-aun::not-yet-todavia-before-the-verb-aun-after-the-verb": [
+   "Todavía / aún",
+   "still / yet (todavía no / aún no = not yet)"
+  ],
+  "de-plata::silver": [
+   "De plata",
+   "made of silver"
+  ],
+  "de-perlas::pearls": [
+   "De perlas",
+   "made of pearls"
+  ],
+  "devolver::return-something": [
+   "Devolver",
+   "to return (something)"
+  ],
+  "yo-devuelvo-el-vestido-no-me-gusto::i-returned-the-dress-i-didn-t-like-it": [
+   "Devolví el vestido. No me gustó.",
+   "I returned the dress. I didn’t like it"
+  ],
+  "la-falda-de-lunares-no-hace-juego-con-la-camisa-de-cuadros::the-spotted-skirt-doesn-t-go-well-with-the-plaid-shirt": [
+   "La falda de lunares no hace juego con la camisa de cuadros",
+   "the polka-dot skirt doesn’t go with the plaid shirt"
+  ],
+  "un-cuento-de-hadas::fairytale": [
+   "Cuento de hadas",
+   "fairy tale"
+  ],
+  "encontrarse-con-alguien::to-meet-with-someone": [
+   "Encontrarse con alguien",
+   "to meet up with someone"
+  ],
+  "nos-encontramos-en-el-restaurante-forno::should-we-meet-at-forno": [
+   "¿Nos encontramos en el restaurante Forno?",
+   "Should we meet at Forno?"
+  ],
+  "seguir::to-continue": [
+   "Seguir",
+   "to continue / to follow"
+  ],
+  "perseguir::to-follow": [
+   "Perseguir",
+   "to chase / to pursue"
+  ],
+  "rebeldes::rebels": [
+   "Los rebeldes",
+   "rebels"
+  ],
+  "sotano::basement": [
+   "El sótano",
+   "basement"
+  ],
+  "lograr-inf::is-able-achieved-something": [
+   "Lograr + infinitivo",
+   "to manage to / succeed in doing something"
+  ],
+  "cegar::to-blind-ir-ciego-ciegas": [
+   "Cegar",
+   "to blind (e→ie: ciego, ciegas)"
+  ],
+  "el-la-dorado-a::gold": [
+   "Dorado/a",
+   "golden / gold-colored"
+  ],
+  "vientre::belly": [
+   "El vientre",
+   "belly / womb"
+  ],
+  "sapo::frog": [
+   "El sapo",
+   "toad"
+  ],
+  "palido-a::pale": [
+   "Pálido",
+   "pale"
+  ],
+  "parto::childbirth": [
+   "El parto",
+   "childbirth"
+  ],
+  "dar-a-la-luz::to-give-birth": [
+   "Dar a luz",
+   "to give birth"
+  ],
+  "no-me-importa-gastar-mucha-electricidad::i-don-t-care-that-i-waste-a-lot-of-electricity": [
+   "No me importa gastar mucha electricidad",
+   "I don’t mind using a lot of electricity"
+  ],
+  "el-varon::male-man-very-macho": [
+   "El varón",
+   "male / man (formal)"
+  ],
+  "los-soldados::soldiers": [
+   "Soldados",
+   "soldiers"
+  ],
+  "una-navaja::knife": [
+   "Una navaja",
+   "pocket knife / razor"
+  ],
+  "disparar::to-shoot-weapon": [
+   "Disparar",
+   "to shoot (a weapon)"
+  ],
+  "tirar-el-balon::to-shoot-the-ball": [
+   "Tirar el balón",
+   "to shoot / throw the ball"
+  ],
+  "mi-sueno-se-hizo-realidad::my-dream-came-true": [
+   "Mi sueño se hizo realidad",
+   "my dream came true"
+  ],
+  "junto-a::with-synonym-for-con": [
+   "Junto a",
+   "next to / along with"
+  ],
+  "las-partes-del-cuerpo-humano::the-body-parts-of-the-human-body": [
+   "Las partes del cuerpo humano",
+   "parts of the human body"
+  ],
+  "el-dedo-del-pie::the-toes": [
+   "El dedo (del pie)",
+   "finger (toe)"
+  ],
+  "me-da-asco::that-makes-me-sick": [
+   "Me da asco",
+   "that disgusts me / gross"
+  ],
+  "el-dolor-de-estomago-es-el-peor::stomach-is-the-worst": [
+   "El dolor de estómago es el peor",
+   "stomach pain is the worst"
+  ],
+  "el-pulmon::lungs": [
+   "El pulmón",
+   "lung"
+  ],
+  "doler-ue::to-hurt-ir-like-gustar": [
+   "Doler (ue)",
+   "to hurt (o→ue, works like gustar)"
+  ],
+  "me-te-le-nos-le-duele-n::to-hurt-conjugated": [
+   "Me / te / le / nos / les duele(n)",
+   "it hurts me / you / him / us / them"
+  ],
+  "a-ti-te-duele-la-muela::your-tooth-hurts": [
+   "A ti te duele la muela",
+   "your molar hurts"
+  ],
+  "tener-dolor-de::to-have-pain-somewhere": [
+   "Tener dolor de",
+   "to have an ache / pain in"
+  ],
+  "roto::broken": [
+   "Roto/a",
+   "broken / ripped"
+  ],
+  "lastimarse-al::to-hurt-oneself": [
+   "Lastimarse (AL)",
+   "to hurt oneself (Latin America)"
+  ],
+  "hacerse-dano-espano::to-hurt-oneself": [
+   "Hacerse daño",
+   "to hurt oneself (Spain)"
+  ],
+  "me-cai-de-las-escaleras-y-me-lastime::i-fell-down-the-stair-and-hurt-myself": [
+   "Me caí de las escaleras y me lastimé",
+   "I fell down the stairs and hurt myself"
+  ],
+  "ser-alergico-a-a::to-be-allergic-to-something": [
+   "Ser alérgico/a a",
+   "to be allergic to something"
+  ],
+  "polvo::dust": [
+   "El polvo",
+   "dust"
+  ],
+  "tocerse-ue::to-sprain-me-tuerzo-te-tuerces": [
+   "Torcerse (ue)",
+   "to sprain / to twist (me tuerzo, te tuerces)"
+  ],
+  "tener-tos-f::to-have-sneezing": [
+   "Tener tos",
+   "to have a cough"
+  ],
+  "toser::to-sneeze": [
+   "Toser",
+   "to cough"
+  ],
+  "en-el-consultorio-del-medico::the-doctor-s-office": [
+   "En el consultorio del médico",
+   "at the doctor’s office"
+  ],
+  "el-beneficio::the-benefits": [
+   "El beneficio",
+   "benefit"
+  ],
+  "el-riesgo::side-effects": [
+   "El riesgo",
+   "risk"
+  ],
+  "el-sintoma::symptoms": [
+   "El síntoma",
+   "symptom"
+  ],
+  "el-antiacido::anti-acid": [
+   "El antiácido",
+   "antacid"
+  ],
+  "el-calmente::pain-killer-ibuprofen-tylenal": [
+   "El calmante",
+   "painkiller (ibuprofen / Tylenol)"
+  ],
+  "el-jarabe::liquid-medicine": [
+   "El jarabe",
+   "syrup (liquid medicine)"
+  ],
+  "circulacion::circulation": [
+   "La circulación",
+   "circulation"
+  ],
+  "respirar::to-breath": [
+   "Respirar",
+   "to breathe"
+  ],
+  "dinousario::dinosaur": [
+   "El dinosaurio",
+   "dinosaur"
+  ],
+  "la-temperatura-estuvo-demasiada-baja::the-temperature-was-too": [
+   "La temperatura estuvo demasiado baja",
+   "the temperature was too low"
+  ],
+  "dolio-dolieron::to-hurt-past-tense": [
+   "Dolió / dolieron",
+   "it hurt / they hurt (doler, past)"
+  ],
+  "ancho::baggy": [
+   "Ancho/a",
+   "wide / baggy"
+  ],
+  "apretados::skinny": [
+   "Apretado/a",
+   "tight"
+  ],
+  "mente::mind": [
+   "La mente",
+   "mind"
+  ],
+  "ser-era-eras-era-eramos-eran::to-be-in-the-past-in-imperfect": [
+   "Ser (imperfecto): era, eras, era, éramos, eran",
+   "was / used to be (imperfect of ser)"
+  ],
+  "cuando-iba-a-osu-siempre-comia-canes::when-i-went-to-osu-i-always-used-to-eat-canes": [
+   "Cuando iba a OSU, siempre comía Canes",
+   "When I went to OSU, I always used to eat Canes"
+  ],
+  "mallas::leggings": [
+   "Las mallas",
+   "leggings"
+  ],
+  "hombro::shoulder": [
+   "El hombro",
+   "shoulder"
+  ],
+  "roto::rip-broken": [
+   "Roto/a",
+   "broken / ripped"
+  ],
+  "tanto-sustantivo-como-sustantivo::both-this-and-something": [
+   "Tanto + sustantivo + como + sustantivo",
+   "both … and … (tanto X como Y)"
+  ],
+  "jardineros::overalls": [
+   "Los jardineros",
+   "overalls"
   ]
  },
  "note_pairs": [

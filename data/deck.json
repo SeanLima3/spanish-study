@@ -573,6 +573,59 @@
    "notes": [
     "Darse cuenta de + algo(noun)"
    ]
+  },
+  {
+   "date": "2026-10-24",
+   "notes": []
+  },
+  {
+   "date": "2026-10-28",
+   "notes": []
+  },
+  {
+   "date": "2026-10-30",
+   "notes": []
+  },
+  {
+   "date": "2026-11-01",
+   "notes": [
+    "Vamos a cenar en un restuarante chino. Que tal si vamos a cenar en un restaurante italiano - Let’s go to dinner at a chinese restaurant. What if we go to an italian restaurant",
+    "Y mira esta corbata de rayas rojas blancos, azules- and look at this, red blue and white striped tie",
+    "Hace dos semanas, Athenas y yo fuimos de compras a Target para mi cumpleaños. Yo quise una chaqueta nueva. Nosotros vimos muchas ropas. Las camisas, las camisetas, los jeans (los vaqueros), y más. Necesito una gorra nueva. Tengo una gorra blanca que es perfecta y necesito una similar. No encontré una gorra nueva. Encontramos una chaqueta de jean y unos vaqueros grandes. Athenas pagó con su tarjeta de crédito para mi regalo."
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "notes": []
+  },
+  {
+   "date": "2026-11-12",
+   "notes": [
+    "De [time/date/location] a [time/date/location] / desde [time/date/location] hasta [time/date/location] - from this to that"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "notes": []
+  },
+  {
+   "date": "2026-11-19",
+   "notes": [
+    "Traje, trajiste, trajo, trajimos, trajeron",
+    "Vine, viniste, vino, vinimos, vinieron"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "notes": [
+    "Pasado",
+    "La moda del pasado",
+    "En los años 60 la gente vestía diferente",
+    "Los vestidos y las faldas eran muy populares - the dresses and skirts were really popular (we use this form because it wasn’t one thing that happened once, it described details)",
+    "Ir -> iba, ibas, iba, íbamos, iban",
+    "Gustar -> Gustaba, Gustaban",
+    "Estar (reg) -> estaba, estabas, estaba, estabamos, estaban"
+   ]
   }
  ],
  "cards": [
@@ -9009,7 +9062,7 @@
   {
    "id": "2026-08-07_la-caja",
    "spanish": "La caja",
-   "english": "box",
+   "english": "box / cash register",
    "lesson": "2026-08-07"
   },
   {
@@ -11285,6 +11338,1482 @@
    "spanish": "Es bastante buena",
    "english": "it’s pretty good",
    "lesson": "2026-10-19"
+  },
+  {
+   "id": "2026-07-12_karina-estudia-tanto-como-carmen",
+   "spanish": "Karina estudia tanto como Carmen",
+   "english": "Karina studies as much as Carmen",
+   "lesson": "2026-07-12"
+  },
+  {
+   "id": "2026-10-24_la-sombra",
+   "spanish": "La sombra",
+   "english": "shade",
+   "lesson": "2026-10-24"
+  },
+  {
+   "id": "2026-10-24_de-nuevo",
+   "spanish": "De nuevo",
+   "english": "again",
+   "lesson": "2026-10-24"
+  },
+  {
+   "id": "2026-10-24_vacio",
+   "spanish": "Vació",
+   "english": "it was empty",
+   "lesson": "2026-10-24"
+  },
+  {
+   "id": "2026-10-24_colgar",
+   "spanish": "Colgar",
+   "english": "to hang (cuelgo, cuelgas, etc. past tense colgué, colgaste)",
+   "lesson": "2026-10-24"
+  },
+  {
+   "id": "2026-10-24_colgado",
+   "spanish": "Colgado",
+   "english": "hanging / hung up",
+   "lesson": "2026-10-24"
+  },
+  {
+   "id": "2026-10-24_la-bolsa",
+   "spanish": "La bolsa",
+   "english": "bag",
+   "lesson": "2026-10-24"
+  },
+  {
+   "id": "2026-10-28_espero-que",
+   "spanish": "Espero que",
+   "english": "hopefully / I hope that",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-resto-de-la-semana",
+   "spanish": "El resto de la semana",
+   "english": "the rest of the week",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_algo",
+   "spanish": "Algo",
+   "english": "something / anything",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_nada",
+   "spanish": "Nada",
+   "english": "nothing",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_alguien",
+   "spanish": "Alguien",
+   "english": "someone / anyone",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_nadie",
+   "spanish": "Nadie",
+   "english": "nobody / no one",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_algun-alguno-a-algunos-as",
+   "spanish": "Algún / alguno(a) / algunos(as)",
+   "english": "some / any (often in questions)",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_ningun-ninguno-a-ningunos-as",
+   "spanish": "Ningún / ninguno(a) / ningunos(as)",
+   "english": "any (negative)",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_salir-bien-mal-ir-bien-mal",
+   "spanish": "Salir bien / mal · ir bien / mal",
+   "english": "to turn out well / badly",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-bolsillo",
+   "spanish": "El bolsillo",
+   "english": "pocket",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-entrada",
+   "spanish": "La entrada",
+   "english": "entrance",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-salida",
+   "spanish": "La salida",
+   "english": "exit",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_tener-mala-cara",
+   "spanish": "Tener mala cara",
+   "english": "to look bad (sick or upset)",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-equivocacion",
+   "spanish": "La equivocación",
+   "english": "mistake",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_equivocarse",
+   "spanish": "Equivocarse",
+   "english": "to be wrong / to make a mistake",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_intimo-a",
+   "spanish": "Íntimo(a)",
+   "english": "intimate",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_a-athenas-no-le-encanta-cocinar-ni-lo-odia",
+   "spanish": "A Athenas no le encanta cocinar ni lo odia",
+   "english": "Athenas doesn’t love cooking, nor hates it",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_gastar",
+   "spanish": "Gastar",
+   "english": "to spend",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_gastar-demasiado-dinero",
+   "spanish": "Gastar demasiado dinero",
+   "english": "to spend too much money",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-cocinera",
+   "spanish": "La cocinera",
+   "english": "cook (person)",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-premio",
+   "spanish": "El premio",
+   "english": "prize",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-abrigo",
+   "spanish": "El abrigo",
+   "english": "coat",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-sueter",
+   "spanish": "El suéter",
+   "english": "sweater",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-blusa",
+   "spanish": "La blusa",
+   "english": "blouse",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-camisa",
+   "spanish": "La camisa",
+   "english": "shirt",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-camiseta",
+   "spanish": "La camiseta",
+   "english": "t-shirt",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-camiseta-sin-mangas",
+   "spanish": "La camiseta sin mangas",
+   "english": "tank top / sleeveless shirt",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-manga",
+   "spanish": "La manga",
+   "english": "sleeve",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_los-pantalones",
+   "spanish": "Los pantalones",
+   "english": "pants",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_los-jeans-los-vaqueros",
+   "spanish": "Los jeans / los vaqueros",
+   "english": "jeans",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-chaqueta",
+   "spanish": "La chaqueta",
+   "english": "jacket",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-falda",
+   "spanish": "La falda",
+   "english": "skirt",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-vestido",
+   "spanish": "El vestido",
+   "english": "dress",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-traje",
+   "spanish": "El traje",
+   "english": "suit",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_la-billetera",
+   "spanish": "La billetera",
+   "english": "wallet",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_el-bolso",
+   "spanish": "El bolso",
+   "english": "purse",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_las-botas",
+   "spanish": "Las botas",
+   "english": "boots",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_los-calcetines",
+   "spanish": "Los calcetines",
+   "english": "socks",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_las-chanclas",
+   "spanish": "Las chanclas",
+   "english": "flip flops",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-28_las-sandalias",
+   "spanish": "Las sandalias",
+   "english": "sandals",
+   "lesson": "2026-10-28"
+  },
+  {
+   "id": "2026-10-30_no-tengo-un-horario-fijo",
+   "spanish": "No tengo un horario fijo",
+   "english": "I don’t have a fixed schedule",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_la-gorra",
+   "spanish": "La gorra",
+   "english": "ball cap",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_el-gorro",
+   "spanish": "El gorro",
+   "english": "beanie",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_la-sudadera-con-capucha",
+   "spanish": "La sudadera (con capucha)",
+   "english": "sweatshirt (hoodie)",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_sudar",
+   "spanish": "Sudar",
+   "english": "to sweat",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_los-pantalones-cortos",
+   "spanish": "Los pantalones cortos",
+   "english": "shorts",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_los-zapatos",
+   "spanish": "Los zapatos",
+   "english": "shoes (all shoes)",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_los-zapatos-de-tacon-alto",
+   "spanish": "Los zapatos de tacón alto",
+   "english": "heels",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_la-ansiedad",
+   "spanish": "La ansiedad",
+   "english": "anxiety",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_las-zapatillas-de-deporte-zapatillas-deportivas",
+   "spanish": "Las zapatillas de deporte / zapatillas deportivas",
+   "english": "sneakers / sport shoes",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_el-probador",
+   "spanish": "El probador",
+   "english": "dressing room",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_el-almacen",
+   "spanish": "El almacén",
+   "english": "warehouse store (Costco / IKEA)",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_dependiente",
+   "spanish": "Dependiente",
+   "english": "dependent / salesperson",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_independiente",
+   "spanish": "Independiente",
+   "english": "independent",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_maria-es-una-mujer-independiente",
+   "spanish": "María es una mujer independiente",
+   "english": "María is an independent woman",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_carlos-es-dependiente-en-una-tienda",
+   "spanish": "Carlos es dependiente en una tienda",
+   "english": "Carlos is a salesperson in a store",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_en-que-puedo-ayudarle",
+   "spanish": "¿En qué puedo ayudarle?",
+   "english": "how can I help you?",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_veo-en-el-sitio-web-que-ustedes-tienen-grandes-rebajas",
+   "spanish": "Veo en el sitio web que ustedes tienen grandes rebajas",
+   "english": "I see on the website that you have big sales",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_en-su-seccion-de-ropa-para-hombres",
+   "spanish": "En su sección de ropa para hombres",
+   "english": "in your men’s clothing section",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_varios-varias",
+   "spanish": "Varios / varias",
+   "english": "several / various",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_diferentes",
+   "spanish": "Diferentes",
+   "english": "different",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_todo-esta-en-liquidacion",
+   "spanish": "Todo está en liquidación",
+   "english": "everything is on clearance",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_que-desea-usted",
+   "spanish": "¿Qué desea usted?",
+   "english": "what would you like? (formal)",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_bueno-vamos-a-ver",
+   "spanish": "Bueno, vamos a ver",
+   "english": "well, let’s see…",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-10-30_los-estilos",
+   "spanish": "Los estilos",
+   "english": "styles",
+   "lesson": "2026-10-30"
+  },
+  {
+   "id": "2026-11-01_es-por-eso-que",
+   "spanish": "Es por eso que",
+   "english": "That’s why (something)",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_es-por-eso-que-no-salgo-de-mi-casa",
+   "spanish": "Es por eso que no salgo de mi casa",
+   "english": "that’s why I don’t leave my house",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_el-precio-baja",
+   "spanish": "El precio baja",
+   "english": "the price goes down",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_votar",
+   "spanish": "Votar",
+   "english": "to vote",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_pasar-tiempo-con",
+   "spanish": "Pasar tiempo con",
+   "english": "to spend time with",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_apagar-la-tele",
+   "spanish": "Apagar la tele",
+   "english": "turn off the tv",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_encender",
+   "spanish": "Encender",
+   "english": "to turn on (lights) (e→ie: enciendo)",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_gritar",
+   "spanish": "Gritar",
+   "english": "to yell",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_abajo",
+   "spanish": "Abajo",
+   "english": "downstairs / below",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_arriba",
+   "spanish": "Arriba",
+   "english": "upstairs / above",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_que-tal",
+   "spanish": "¿Qué tal…?",
+   "english": "how about…? / what’s up?",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_esta-es-una-verdadera-ganga",
+   "spanish": "Esta es una verdadera ganga",
+   "english": "this is a real bargain",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_una-camisa-de-algodon",
+   "spanish": "Una camisa de algodón",
+   "english": "a cotton shirt",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_diseno-color",
+   "spanish": "Diseño + color",
+   "english": "describe the design, then the color (camisa de rayas rojas)",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_aceptan-tarjetas-de-credito",
+   "spanish": "¿Aceptan tarjetas de crédito?",
+   "english": "do you accept credit cards?",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_en-efectivo",
+   "spanish": "En efectivo",
+   "english": "cash (physical)",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_puedo-pagar-en-efectivo",
+   "spanish": "¿Puedo pagar en efectivo?",
+   "english": "Can I pay in cash?",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_la-bufanda",
+   "spanish": "La bufanda",
+   "english": "scarf",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_los-guantes-de-invierno",
+   "spanish": "Los guantes (de invierno)",
+   "english": "gloves (winter)",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_las-telas",
+   "spanish": "Las telas",
+   "english": "clothing material (fabric)",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_la-chaqueta-de-cuero",
+   "spanish": "La chaqueta de cuero",
+   "english": "leather jacket",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_el-sueter-de-lana",
+   "spanish": "El suéter de lana",
+   "english": "wool sweater",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-01_la-blusa-de-seda",
+   "spanish": "La blusa de seda",
+   "english": "silk blouse",
+   "lesson": "2026-11-01"
+  },
+  {
+   "id": "2026-11-11_ahora-podemos-viajar-a-donde-queremos",
+   "spanish": "Ahora podemos viajar a donde queremos",
+   "english": "now we can travel where we want",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_dondequiera",
+   "spanish": "Dondequiera",
+   "english": "wherever",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_a-cualquier-lugar",
+   "spanish": "A cualquier lugar",
+   "english": "anywhere",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_inmediatamente",
+   "spanish": "Inmediatamente",
+   "english": "immediately",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_en-un-abrir-y-cerrar-de-ojos",
+   "spanish": "En un abrir y cerrar de ojos",
+   "english": "in the blink of an eye",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_no-puedo-creer-lo-facil-que-es-viajar-en-europa",
+   "spanish": "No puedo creer lo fácil que es viajar en Europa",
+   "english": "I can’t believe how easy it is to travel in europe",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_camisa-de-rayas",
+   "spanish": "Camisa de rayas",
+   "english": "striped shirt",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_estar-en-rebaja",
+   "spanish": "Estar en rebaja",
+   "english": "to be on sale",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_probarse",
+   "spanish": "Probarse",
+   "english": "to try on (clothes)",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_me-permite-probarme-estos-zapatos",
+   "spanish": "¿Me permite probarme estos zapatos?",
+   "english": "may I try on these shoes?",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_calzar",
+   "spanish": "Calzar",
+   "english": "to wear (a shoe size): calzo un ___ = I wear a size ___",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_todavia-aun",
+   "spanish": "Todavía / aún",
+   "english": "still / yet (todavía no / aún no = not yet)",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_la-farmacia",
+   "spanish": "La farmacia",
+   "english": "pharmacy",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_de-diamantes",
+   "spanish": "De diamantes",
+   "english": "made of diamond",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_de-oro",
+   "spanish": "De oro",
+   "english": "made of gold",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_de-plata",
+   "spanish": "De plata",
+   "english": "made of silver",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_de-perlas",
+   "spanish": "De perlas",
+   "english": "made of pearls",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_devolvi-el-vestido-no-me-gusto",
+   "spanish": "Devolví el vestido. No me gustó.",
+   "english": "I returned the dress. I didn’t like it",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_hacer-juego",
+   "spanish": "Hacer juego",
+   "english": "to match / to go well with (clothing)",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-11_la-falda-de-lunares-no-hace-juego-con-la-camisa-de-cuadros",
+   "spanish": "La falda de lunares no hace juego con la camisa de cuadros",
+   "english": "the polka-dot skirt doesn’t go with the plaid shirt",
+   "lesson": "2026-11-11"
+  },
+  {
+   "id": "2026-11-12_encontrarse-con-alguien",
+   "spanish": "Encontrarse con alguien",
+   "english": "to meet up with someone",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_nos-encontramos-en-el-restaurante-forno",
+   "spanish": "¿Nos encontramos en el restaurante Forno?",
+   "english": "Should we meet at Forno?",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_la-magia",
+   "spanish": "La magia",
+   "english": "magic",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_seguir",
+   "spanish": "Seguir",
+   "english": "to continue / to follow",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_perseguir",
+   "spanish": "Perseguir",
+   "english": "to chase / to pursue",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-ejercito",
+   "spanish": "El ejército",
+   "english": "army",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_los-rebeldes",
+   "spanish": "Los rebeldes",
+   "english": "rebels",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_la-sirvienta",
+   "spanish": "La sirvienta",
+   "english": "servant",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_subterraneo",
+   "spanish": "Subterráneo",
+   "english": "underground",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-sotano",
+   "spanish": "El sótano",
+   "english": "basement",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_planta-baja",
+   "spanish": "Planta baja",
+   "english": "ground floor",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_lograr-infinitivo",
+   "spanish": "Lograr + infinitivo",
+   "english": "to manage to / succeed in doing something",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_cegar",
+   "spanish": "Cegar",
+   "english": "to blind (e→ie: ciego, ciegas)",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_ciego",
+   "spanish": "Ciego",
+   "english": "blind",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-alma",
+   "spanish": "El alma",
+   "english": "soul",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_la-piedra",
+   "spanish": "La piedra",
+   "english": "stone",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_dorado-a",
+   "spanish": "Dorado/a",
+   "english": "golden / gold-colored",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-vientre",
+   "spanish": "El vientre",
+   "english": "belly / womb",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-sapo",
+   "spanish": "El sapo",
+   "english": "toad",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_la-cueva",
+   "spanish": "La cueva",
+   "english": "cave",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_enojarse-con-alguien",
+   "spanish": "Enojarse con alguien",
+   "english": "to get mad at someone",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-parto",
+   "spanish": "El parto",
+   "english": "childbirth",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_dar-a-luz",
+   "spanish": "Dar a luz",
+   "english": "to give birth",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_no-me-importa-gastar-mucha-electricidad",
+   "spanish": "No me importa gastar mucha electricidad",
+   "english": "I don’t mind using a lot of electricity",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_no-me-importan-mis-vecinos",
+   "spanish": "No me importan mis vecinos",
+   "english": "I don’t care about my neighbors",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_no-importa",
+   "spanish": "No importa",
+   "english": "it’s not important",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_no-es-importante",
+   "spanish": "No es importante",
+   "english": "it’s not important",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_me-da-igual",
+   "spanish": "Me da igual",
+   "english": "I don’t care",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-12_el-varon",
+   "spanish": "El varón",
+   "english": "male / man (formal)",
+   "lesson": "2026-11-12"
+  },
+  {
+   "id": "2026-11-17_defenderse",
+   "spanish": "Defenderse",
+   "english": "to defend oneself",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_defender-a-alguien",
+   "spanish": "Defender a alguien",
+   "english": "to defend someone",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_una-navaja",
+   "spanish": "Una navaja",
+   "english": "pocket knife / razor",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_inocente",
+   "spanish": "Inocente",
+   "english": "innocent",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-sangre",
+   "spanish": "La sangre",
+   "english": "blood",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_disparar",
+   "spanish": "Disparar",
+   "english": "to shoot (a weapon)",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_tirar-el-balon",
+   "spanish": "Tirar el balón",
+   "english": "to shoot / throw the ball",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-arma",
+   "spanish": "El arma",
+   "english": "weapon",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_derramarse",
+   "spanish": "Derramarse",
+   "english": "to spill",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_borracho-a",
+   "spanish": "Borracho(a)",
+   "english": "drunk",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_estar-borracho",
+   "spanish": "Estar borracho",
+   "english": "to be drunk",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_hacerse-realidad",
+   "spanish": "Hacerse realidad",
+   "english": "to come true",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_mi-sueno-se-hizo-realidad",
+   "spanish": "Mi sueño se hizo realidad",
+   "english": "my dream came true",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_junto-a",
+   "spanish": "Junto a",
+   "english": "next to / along with",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_chistoso-comico",
+   "spanish": "Chistoso / cómico",
+   "english": "funny",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_las-partes-del-cuerpo-humano",
+   "spanish": "Las partes del cuerpo humano",
+   "english": "parts of the human body",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-boca",
+   "spanish": "La boca",
+   "english": "mouth",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-brazo",
+   "spanish": "El brazo",
+   "english": "arm",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-cabeza",
+   "spanish": "La cabeza",
+   "english": "head",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-corazon",
+   "spanish": "El corazón",
+   "english": "heart",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-dedo-del-pie",
+   "spanish": "El dedo (del pie)",
+   "english": "finger (toe)",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_me-da-asco",
+   "spanish": "Me da asco",
+   "english": "that disgusts me / gross",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-espalda",
+   "spanish": "La espalda",
+   "english": "back",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-dolor-de-estomago-es-el-peor",
+   "spanish": "El dolor de estómago es el peor",
+   "english": "stomach pain is the worst",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-garganta",
+   "spanish": "La garganta",
+   "english": "throat",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-lengua",
+   "spanish": "La lengua",
+   "english": "tongue",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-muela",
+   "spanish": "La muela",
+   "english": "molar (tooth)",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-oido",
+   "spanish": "El oído",
+   "english": "ear (interior)",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-oreja",
+   "spanish": "La oreja",
+   "english": "ear (exterior)",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-pecho",
+   "spanish": "El pecho",
+   "english": "chest",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-pie",
+   "spanish": "El pie",
+   "english": "foot",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-pierna",
+   "spanish": "La pierna",
+   "english": "leg",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_el-pulmon",
+   "spanish": "El pulmón",
+   "english": "lung",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_la-rodilla",
+   "spanish": "La rodilla",
+   "english": "knee",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_problemas-de-salud",
+   "spanish": "Problemas de salud",
+   "english": "health problems",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_doler-ue",
+   "spanish": "Doler (ue)",
+   "english": "to hurt (o→ue, works like gustar)",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_me-te-le-nos-les-duele-n",
+   "spanish": "Me / te / le / nos / les duele(n)",
+   "english": "it hurts me / you / him / us / them",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_a-ella-le-duele-la-rodilla",
+   "spanish": "A ella le duele la rodilla",
+   "english": "her knee hurts",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_a-ti-te-duele-la-muela",
+   "spanish": "A ti te duele la muela",
+   "english": "your molar hurts",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_a-athenas-le-duele-la-muela",
+   "spanish": "A Athenas le duele la muela",
+   "english": "Athenas’ tooth hurts",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-17_tener-dolor-de",
+   "spanish": "Tener dolor de",
+   "english": "to have an ache / pain in",
+   "lesson": "2026-11-17"
+  },
+  {
+   "id": "2026-11-19_roto-a",
+   "spanish": "Roto/a",
+   "english": "broken / ripped",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_romper",
+   "spanish": "Romper",
+   "english": "to break",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_lastimarse-al",
+   "spanish": "Lastimarse (AL)",
+   "english": "to hurt oneself (Latin America)",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_hacerse-dano",
+   "spanish": "Hacerse daño",
+   "english": "to hurt oneself (Spain)",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_me-cai-de-las-escaleras-y-me-lastime",
+   "spanish": "Me caí de las escaleras y me lastimé",
+   "english": "I fell down the stairs and hurt myself",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_un-hueso",
+   "spanish": "Un hueso",
+   "english": "a bone",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_romperse-un-hueso",
+   "spanish": "Romperse (un hueso)",
+   "english": "to break a bone",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_ser-alergico-a-a",
+   "spanish": "Ser alérgico/a a",
+   "english": "to be allergic to something",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-polvo",
+   "spanish": "El polvo",
+   "english": "dust",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_torcerse-ue",
+   "spanish": "Torcerse (ue)",
+   "english": "to sprain / to twist (me tuerzo, te tuerces)",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-dolor-de-cabeza",
+   "spanish": "Tener dolor de cabeza",
+   "english": "to have a head ache",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-fiebre",
+   "spanish": "Tener fiebre",
+   "english": "to have a fever",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-fiebre",
+   "spanish": "La fiebre",
+   "english": "fever",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-gripe",
+   "spanish": "La gripe",
+   "english": "flu",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-gripe",
+   "spanish": "Tener gripe",
+   "english": "to have the flu",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-una-infeccion",
+   "spanish": "Tener una infección",
+   "english": "to have an infection",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-nauseas",
+   "spanish": "Tener náuseas",
+   "english": "to have nausea",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-un-resfriado",
+   "spanish": "Tener un resfriado",
+   "english": "to have a cold",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tener-tos",
+   "spanish": "Tener tos",
+   "english": "to have a cough",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_toser",
+   "spanish": "Toser",
+   "english": "to cough",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_en-el-consultorio-del-medico",
+   "spanish": "En el consultorio del médico",
+   "english": "at the doctor’s office",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-beneficio",
+   "spanish": "El beneficio",
+   "english": "benefit",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-riesgo",
+   "spanish": "El riesgo",
+   "english": "risk",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-diagnostico",
+   "spanish": "El diagnóstico",
+   "english": "diagnosis",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-enfermedad",
+   "spanish": "La enfermedad",
+   "english": "sickness / illness",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-examen-fisico",
+   "spanish": "El examen físico",
+   "english": "physical exam",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-inyeccion",
+   "spanish": "La inyección",
+   "english": "injection",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_inyectar",
+   "spanish": "Inyectar",
+   "english": "to inject",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-la-paciente",
+   "spanish": "El / la paciente",
+   "english": "patient",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-radiografia",
+   "spanish": "La radiografía",
+   "english": "x-ray",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-receta",
+   "spanish": "La receta",
+   "english": "prescription / recipe",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-sintoma",
+   "spanish": "El síntoma",
+   "english": "symptom",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-sala-de-urgencias",
+   "spanish": "La sala de urgencias",
+   "english": "emergency room",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-acupuntura",
+   "spanish": "La acupuntura",
+   "english": "acupuncture",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-antiacido",
+   "spanish": "El antiácido",
+   "english": "antacid",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-antibiotico",
+   "spanish": "El antibiótico",
+   "english": "antibiotics",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-aspirina",
+   "spanish": "La aspirina",
+   "english": "aspirin",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-calmante",
+   "spanish": "El calmante",
+   "english": "painkiller (ibuprofen / Tylenol)",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-jarabe",
+   "spanish": "El jarabe",
+   "english": "syrup (liquid medicine)",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-medicamento-herbal",
+   "spanish": "El medicamento herbal",
+   "english": "herbal medicine",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-pastilla",
+   "spanish": "La pastilla",
+   "english": "pill",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_tomar-la-presion-al-tomar-la-tension-esp",
+   "spanish": "Tomar la presión (AL) / tomar la tensión (Esp)",
+   "english": "To take blood pressure",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_la-circulacion",
+   "spanish": "La circulación",
+   "english": "circulation",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_respirar",
+   "spanish": "Respirar",
+   "english": "to breathe",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_el-dinosaurio",
+   "spanish": "El dinosaurio",
+   "english": "dinosaur",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_mientras-tanto",
+   "spanish": "Mientras tanto",
+   "english": "meanwhile",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_de-pronto",
+   "spanish": "De pronto",
+   "english": "suddenly",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_escapar",
+   "spanish": "Escapar",
+   "english": "to escape",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19_vencer",
+   "spanish": "Vencer",
+   "english": "to defeat",
+   "lesson": "2026-11-19"
+  },
+  {
+   "id": "2026-11-25_la-temperatura-estuvo-demasiado-baja",
+   "spanish": "La temperatura estuvo demasiado baja",
+   "english": "the temperature was too low",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_dolio-dolieron",
+   "spanish": "Dolió / dolieron",
+   "english": "it hurt / they hurt (doler, past)",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_el-imperfecto",
+   "spanish": "El imperfecto",
+   "english": "imperfect past",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_ancho-a",
+   "spanish": "Ancho/a",
+   "english": "wide / baggy",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_apretado-a",
+   "spanish": "Apretado/a",
+   "english": "tight",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_la-mente",
+   "spanish": "La mente",
+   "english": "mind",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_ser-imperfecto-era-eras-era-eramos-eran",
+   "spanish": "Ser (imperfecto): era, eras, era, éramos, eran",
+   "english": "was / used to be (imperfect of ser)",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_cuando-iba-a-osu-siempre-comia-canes",
+   "spanish": "Cuando iba a OSU, siempre comía Canes",
+   "english": "When I went to OSU, I always used to eat Canes",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_las-mallas",
+   "spanish": "Las mallas",
+   "english": "leggings",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_el-hombro",
+   "spanish": "El hombro",
+   "english": "shoulder",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_tanto-sustantivo-como-sustantivo",
+   "spanish": "Tanto + sustantivo + como + sustantivo",
+   "english": "both … and … (tanto X como Y)",
+   "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25_los-jardineros",
+   "spanish": "Los jardineros",
+   "english": "overalls",
+   "lesson": "2026-11-25"
   }
  ]
 }

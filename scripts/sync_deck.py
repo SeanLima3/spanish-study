@@ -32,7 +32,7 @@ SKIP_RE = re.compile(
     r"why are the images|for future homework|book has a website|"
     r"combine irregular|2 sentences for all|cuarenta mas verbos|"
     r"5 frases|5 debes|summary$|"
-    r"print those cards|cinco frases$|tema once|tarea \^|tarea, |go back to)",
+    r"print those cards|cinco frases$|tema once|tarea \^|tarea, |go back to|find the)",
     re.IGNORECASE,
 )
 
