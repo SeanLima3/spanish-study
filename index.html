@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#1c1917">
   <title>Español · Flash Cards</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇪🇸</text></svg>">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
   <header class="app-header">
@@ -54,6 +54,11 @@
               <span class="mode-count" id="count-incorrect"></span>
               <span class="mode-desc">ones you got wrong</span>
             </button>
+            <button class="mode-card" data-mode="weak">
+              <span class="mode-name">Weak spots</span>
+              <span class="mode-count" id="count-weak"></span>
+              <span class="mode-desc">low lifetime accuracy</span>
+            </button>
             <button class="mode-card" data-mode="all">
               <span class="mode-name">All cards</span>
               <span class="mode-count" id="count-all"></span>
@@ -64,13 +69,21 @@
               <span class="mode-count" id="count-lessons"></span>
               <span class="mode-desc">pick lesson dates</span>
             </button>
-            <button class="mode-card mode-card-wide" data-mode="topics">
+            <button class="mode-card" data-mode="topics">
               <span class="mode-name">By topic</span>
               <span class="mode-count" id="count-topics"></span>
-              <span class="mode-desc">type what your quiz covers, or pick topics</span>
+              <span class="mode-desc">type what your quiz covers</span>
             </button>
           </div>
           <div id="lesson-picker" class="chip-row hidden"></div>
+          <div id="weak-picker" class="hidden">
+            <div class="chip-row">
+              <button class="chip" data-weak="60">under 60%</button>
+              <button class="chip" data-weak="75">under 75%</button>
+              <button class="chip" data-weak="90">under 90%</button>
+            </div>
+            <p class="topic-feedback">Cards you’ve answered at least twice, across all sessions.</p>
+          </div>
           <div id="topic-picker" class="hidden">
             <label class="topic-search-label" for="topic-search">What’s on your quiz?</label>
             <div class="topic-search-row">
@@ -125,6 +138,9 @@
           <button class="btn-answer btn-right hidden" id="btn-right">✓ Got it</button>
         </div>
         <p class="key-hint" id="key-hint">space to flip · ← missed · → got it</p>
+        <button class="btn-retire" id="btn-retire" title="Take this card out of rotation — you can bring it back from Stats">Retire this card</button>
+      </div>
+      <div class="toast hidden" id="toast"><span id="toast-text"></span><button id="toast-undo">Undo</button>
       </div>
 
       <!-- summary -->
@@ -155,6 +171,12 @@
       <div class="panel">
         <h2>Trouble words</h2>
         <div id="stats-trouble"></div>
+      </div>
+      <div class="panel">
+        <h2>Retired words <span class="h-count" id="retired-count"></span></h2>
+        <p class="muted">Cards you know well enough to skip. They’re out of every study mode until you restore them; their stats are kept.</p>
+        <input type="search" class="list-search hidden" id="retired-search" placeholder="Filter retired words" autocomplete="off">
+        <div id="stats-retired"></div>
       </div>
       <div class="panel">
         <h2>By lesson</h2>
@@ -201,8 +223,8 @@
     </section>
   </main>
 
-  <script src="js/srs.js?v=2"></script>
+  <script src="js/srs.js?v=3"></script>
   <script src="js/parser.js?v=2"></script>
-  <script src="js/app.js?v=3"></script>
+  <script src="js/app.js?v=4"></script>
 </body>
 </html>

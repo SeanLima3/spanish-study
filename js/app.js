@@ -5,6 +5,7 @@
     progress: "spanish-study.progress.v1",
     prefs: "spanish-study.prefs.v1",
     customCards: "spanish-study.customCards.v1",
+    retired: "spanish-study.retired.v1", // { cardId: "YYYY-MM-DD" retired on }
   };
 
   const state = {
@@ -13,10 +14,11 @@
     grammar: { topicOrder: [], bySlug: {} },
     topics: { topics: [], byCard: {} },
     progress: loadJSON(LS.progress, {}),
+    retired: loadJSON(LS.retired, {}),
     prefs: Object.assign(
       {
         direction: "es-en", mode: "review", length: 25, lessonDates: [], quizStyle: "flip", notesMode: "topic",
-        topicIds: [], topicWords: [], topicQuery: "",
+        topicIds: [], topicWords: [], topicQuery: "", weakBelow: 75,
       },
       loadJSON(LS.prefs, {})
     ),
@@ -37,6 +39,16 @@
   }
   function saveProgress() { saveJSON(LS.progress, state.progress); }
   function savePrefs() { saveJSON(LS.prefs, state.prefs); }
+  function saveRetired() { saveJSON(LS.retired, state.retired); }
+  const isRetired = (id) => Object.prototype.hasOwnProperty.call(state.retired, id);
+  const activeCards = () => state.deck.cards.filter((c) => !isRetired(c.id));
+
+  // "7/9 right · 78%" for a card's lifetime record
+  function recordText(p) {
+    const acc = SRS.accuracy(p);
+    if (acc === null) return "first time";
+    return `${p.correct}/${p.correct + p.incorrect} right · ${Math.round(acc * 100)}%`;
+  }
 
   const $ = (id) => document.getElementById(id);
   const shuffle = (a) => {
@@ -165,12 +177,19 @@
   /* ---------- card pools ---------- */
   function poolFor(mode, lessonDates) {
     const today = SRS.todayStr();
-    const cards = state.deck.cards;
+    const cards = activeCards();
     if (mode === "review") return cards.filter((c) => SRS.isDue(state.progress[c.id], today));
     if (mode === "incorrect") return cards.filter((c) => SRS.isTrouble(state.progress[c.id]));
     if (mode === "lessons") return cards.filter((c) => lessonDates.includes(c.lesson));
-    if (mode === "topics") return topicCards(state.prefs.topicIds, state.prefs.topicWords);
+    if (mode === "weak") return cards.filter((c) => isWeak(state.progress[c.id]));
+    if (mode === "topics") return topicCards(state.prefs.topicIds, state.prefs.topicWords).filter((c) => !isRetired(c.id));
     return cards.slice();
+  }
+
+  const WEAK_MIN_ATTEMPTS = 2;
+  function isWeak(p) {
+    if (!p || p.correct + p.incorrect < WEAK_MIN_ATTEMPTS) return false;
+    return SRS.accuracy(p) * 100 < state.prefs.weakBelow;
   }
 
   function topicCount(id) {
@@ -229,7 +248,8 @@
   function renderSetup() {
     $("count-review").textContent = poolFor("review").length;
     $("count-incorrect").textContent = poolFor("incorrect").length;
-    $("count-all").textContent = state.deck.cards.length;
+    $("count-weak").textContent = poolFor("weak").length;
+    $("count-all").textContent = activeCards().length;
     $("count-lessons").textContent = state.deck.lessons.length;
     $("count-topics").textContent = state.topics.topics.length;
 
@@ -258,6 +278,9 @@
     if (state.prefs.mode === "lessons") {
       lp.querySelectorAll(".chip").forEach((chip) => chip.classList.toggle("active", state.prefs.lessonDates.includes(chip.dataset.date)));
     }
+
+    $("weak-picker").classList.toggle("hidden", state.prefs.mode !== "weak");
+    document.querySelectorAll("#weak-picker .chip").forEach((c) => c.classList.toggle("active", Number(c.dataset.weak) === state.prefs.weakBelow));
 
     renderTopicPicker();
 
@@ -329,7 +352,9 @@
     $("card-lang").textContent = showSpanish ? "Español" : "English";
     $("card-word").textContent = showSpanish ? card.spanish : card.english;
     $("card-meta").textContent =
-      showingBack || mc ? `lesson ${fmtDate(card.lesson)}${item.requeued ? " · again" : ""}` : "";
+      showingBack || mc
+        ? `lesson ${fmtDate(card.lesson)} · ${recordText(state.progress[card.id])}${item.requeued ? " · again" : ""}`
+        : "";
     $("flip-hint").classList.toggle("hidden", mc || showingBack);
     $("flashcard").classList.toggle("flipped", showingBack);
     $("btn-wrong").classList.toggle("hidden", mc || !showingBack);
@@ -402,6 +427,52 @@
     setTimeout(advance, chosen.correct ? 650 : 1500);
   }
 
+  /* ---------- retiring ---------- */
+  let toastTimer;
+  function showToast(text, onUndo) {
+    $("toast-text").textContent = text;
+    $("toast").classList.remove("hidden");
+    $("toast-undo").onclick = () => {
+      hideToast();
+      onUndo();
+    };
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(hideToast, 5000);
+  }
+  function hideToast() {
+    clearTimeout(toastTimer);
+    $("toast").classList.add("hidden");
+  }
+
+  function setRetired(id, on) {
+    if (on) state.retired[id] = SRS.todayStr();
+    else delete state.retired[id];
+    saveRetired();
+  }
+
+  // Drop the current card (and its later "again" copy) from the session without scoring it.
+  function retireCurrent() {
+    const s = state.session;
+    const item = currentItem();
+    if (!item || item.answered) return;
+    const card = state.cardsById.get(item.id);
+    setRetired(item.id, true);
+    const removed = [];
+    for (let i = s.queue.length - 1; i >= s.idx; i--) {
+      if (s.queue[i].id === item.id) removed.unshift({ i, it: s.queue.splice(i, 1)[0] });
+    }
+    s.flipped = false;
+    showToast(`Retired “${card.spanish}”`, () => {
+      setRetired(item.id, false);
+      if (state.session !== s) return;
+      for (const { i, it } of removed) s.queue.splice(i, 0, it);
+      if (!$("study-summary").classList.contains("hidden")) showStudyPane("session");
+      renderCard();
+    });
+    if (s.idx >= s.queue.length) return endSession();
+    renderCard();
+  }
+
   function endSession() {
     const s = state.session;
     $("summary-title").textContent = s.wrong === 0 ? "¡Perfecto! 🎉" : "Session done";
@@ -413,13 +484,13 @@
         return `<div class="missed-word"><span>${esc(c.spanish)}</span><em>${esc(c.english)}</em></div>`;
       })
       .join("");
-    $("btn-redo").classList.toggle("hidden", s.missedIds.length === 0);
+    $("btn-redo").classList.toggle("hidden", !s.missedIds.some((id) => !isRetired(id)));
     showStudyPane("summary");
   }
 
   /* ---------- stats ---------- */
   function renderStats() {
-    const cards = state.deck.cards;
+    const cards = activeCards();
     const today = SRS.todayStr();
     let studied = 0, right = 0, wrong = 0, due = 0;
     const boxes = [0, 0, 0, 0, 0, 0]; // index 0 = new
@@ -438,7 +509,8 @@
       <div class="stat"><b>${cards.length}</b><span>cards</span></div>
       <div class="stat"><b>${studied}</b><span>studied</span></div>
       <div class="stat"><b>${due}</b><span>due now</span></div>
-      <div class="stat"><b>${acc === null ? "–" : acc + "%"}</b><span>accuracy</span></div>`;
+      <div class="stat"><b>${acc === null ? "–" : acc + "%"}</b><span>accuracy</span></div>
+      <div class="stat"><b>${Object.keys(state.retired).length}</b><span>retired</span></div>`;
 
     const boxLabels = ["New", "Box 1", "Box 2", "Box 3", "Box 4", "Box 5"];
     const max = Math.max(...boxes, 1);
@@ -460,7 +532,7 @@
       ? trouble
           .map((c) => {
             const p = state.progress[c.id];
-            return `<div class="missed-word"><span>${esc(c.spanish)} <em style="font-size:.8em">✗${p.incorrect} ✓${p.correct}</em></span><em>${esc(c.english)}</em></div>`;
+            return `<div class="missed-word"><span>${esc(c.spanish)} <em style="font-size:.8em">✗${p.incorrect} ✓${p.correct} · ${Math.round(SRS.accuracy(p) * 100)}%</em></span><em>${esc(c.english)}</em></div>`;
           })
           .join("")
       : `<p class="muted">Nothing here yet — misses will show up as you study.</p>`;
@@ -479,12 +551,38 @@
         return `<div class="lesson-stat"><span><b>${fmtDate(l.date)}</b> · ${lc.length} cards</span><span class="acc">${lacc}</span><span class="due-badge">${lessonDue} due</span></div>`;
       })
       .join("");
+
+    renderRetired();
+  }
+
+  function renderRetired() {
+    const ids = Object.keys(state.retired).filter((id) => state.cardsById.has(id));
+    $("retired-count").textContent = ids.length ? `(${ids.length})` : "";
+    $("retired-search").classList.toggle("hidden", ids.length < 8);
+    const q = normText($("retired-search").value || "");
+    const rows = ids
+      .map((id) => state.cardsById.get(id))
+      .filter((c) => !q || normText(c.spanish + " " + c.english).includes(q))
+      .sort((a, b) => state.retired[b.id].localeCompare(state.retired[a.id]) || a.spanish.localeCompare(b.spanish));
+    $("stats-retired").innerHTML = !ids.length
+      ? `<p class="muted" style="margin-top:.6rem">None yet — tap “Retire this card” while studying.</p>`
+      : rows.length
+        ? rows
+            .map(
+              (c) => `<div class="retired-row">
+                <span class="words"><span>${esc(c.spanish)}</span><em>${esc(c.english)}</em></span>
+                <span class="meta">${recordText(state.progress[c.id])}<br>retired ${fmtDate(state.retired[c.id])}</span>
+                <button class="btn-restore" data-restore="${esc(c.id)}">Restore</button>
+              </div>`
+            )
+            .join("")
+        : `<p class="muted" style="margin-top:.6rem">No retired words match.</p>`;
   }
 
   /* ---------- backup ---------- */
   function exportProgress() {
     const blob = new Blob(
-      [JSON.stringify({ exportedAt: new Date().toISOString(), progress: state.progress, customCards: loadJSON(LS.customCards, []) }, null, 1)],
+      [JSON.stringify({ exportedAt: new Date().toISOString(), progress: state.progress, retired: state.retired, customCards: loadJSON(LS.customCards, []) }, null, 1)],
       { type: "application/json" }
     );
     const a = document.createElement("a");
@@ -499,6 +597,10 @@
     if (!data.progress) throw new Error("Not a progress backup file");
     Object.assign(state.progress, data.progress);
     saveProgress();
+    if (data.retired && typeof data.retired === "object") {
+      Object.assign(state.retired, data.retired);
+      saveRetired();
+    }
     if (Array.isArray(data.customCards) && data.customCards.length) {
       const existing = loadJSON(LS.customCards, []);
       const have = new Set(existing.map((c) => c.id));
@@ -692,6 +794,26 @@
       savePrefs();
       renderSetup();
     });
+    $("weak-picker").addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      state.prefs.weakBelow = Number(chip.dataset.weak);
+      savePrefs();
+      renderSetup();
+    });
+    $("btn-retire").addEventListener("click", retireCurrent);
+    $("retired-search").addEventListener("input", renderRetired);
+    $("stats-retired").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-restore]");
+      if (!b) return;
+      const id = b.dataset.restore;
+      setRetired(id, false);
+      renderStats();
+      showToast(`Restored “${state.cardsById.get(id).spanish}”`, () => {
+        setRetired(id, true);
+        renderStats();
+      });
+    });
     $("length-picker").addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (!b) return;
@@ -711,6 +833,7 @@
     $("btn-wrong").addEventListener("click", () => answer(false));
     $("btn-exit").addEventListener("click", () => {
       state.session = null;
+      hideToast();
       showStudyPane("setup");
     });
     $("btn-direction").addEventListener("click", () => {
@@ -720,7 +843,7 @@
       renderCard();
     });
 
-    $("btn-redo").addEventListener("click", () => startSession(shuffle(state.session.missedIds.slice())));
+    $("btn-redo").addEventListener("click", () => startSession(shuffle(state.session.missedIds.filter((id) => !isRetired(id)))));
     $("btn-again").addEventListener("click", () => {
       state.session = null;
       showStudyPane("setup");

@@ -43,5 +43,11 @@ const SRS = (() => {
     return p.lastResult === "incorrect" || (p.box === 1 && p.incorrect > 0);
   }
 
-  return { INTERVALS, todayStr, addDays, defaultProgress, applyResult, isDue, isTrouble };
+  // Lifetime accuracy (0-1), or null if never answered.
+  function accuracy(p) {
+    const n = p ? p.correct + p.incorrect : 0;
+    return n ? p.correct / n : null;
+  }
+
+  return { INTERVALS, todayStr, addDays, defaultProgress, applyResult, isDue, isTrouble, accuracy };
 })();

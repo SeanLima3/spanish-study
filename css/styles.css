@@ -262,6 +262,30 @@ main { max-width: 640px; margin: 0 auto; padding: 1.25rem 1rem 4rem; }
 .key-hint { text-align: center; font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem; }
 @media (pointer: coarse) { .key-hint { display: none; } }
 
+/* retire */
+.btn-retire { display: block; margin: 1.1rem auto 0; font-size: 0.8rem; color: var(--text-muted); padding: 0.35rem 0.8rem; border-radius: 999px; border: 1px dashed var(--border); }
+.btn-retire:hover { color: var(--text); border-color: var(--text-muted); }
+.toast {
+  position: fixed; left: 50%; bottom: calc(1.25rem + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; align-items: center; gap: 0.9rem; max-width: calc(100% - 2rem);
+  background: var(--text); color: var(--bg); padding: 0.65rem 0.75rem 0.65rem 1rem; border-radius: 12px;
+  box-shadow: var(--shadow); font-size: 0.9rem; z-index: 20;
+}
+.toast span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.toast button { color: var(--accent); font-weight: 700; flex-shrink: 0; }
+.h-count { font-weight: 400; opacity: 0.8; }
+.list-search {
+  width: 100%; margin: 0.8rem 0 0.3rem; border: 1.5px solid var(--border); border-radius: 10px;
+  background: var(--bg); color: var(--text); padding: 0.55rem 0.7rem; font: inherit; font-size: 0.95rem;
+}
+.retired-row { display: flex; align-items: center; gap: 0.8rem; padding: 0.5rem 0.1rem; border-top: 1px solid var(--border); font-size: 0.92rem; }
+.retired-row:first-child { border-top: none; }
+.retired-row .words { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.retired-row .words em { color: var(--text-muted); font-style: normal; font-size: 0.85rem; }
+.retired-row .meta { color: var(--text-muted); font-size: 0.78rem; text-align: right; white-space: nowrap; }
+.btn-restore { font-size: 0.82rem; font-weight: 650; color: var(--accent); background: var(--accent-soft); padding: 0.3rem 0.7rem; border-radius: 999px; flex-shrink: 0; }
+#weak-picker .topic-feedback { margin-top: 0.4rem; }
+
 /* ============ summary ============ */
 .summary-panel { text-align: center; }
 .summary-panel h2 { font-size: 1.1rem; text-transform: none; letter-spacing: 0; color: var(--text); }
