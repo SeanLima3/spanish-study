@@ -2231,6 +2231,86 @@
   "jardineros::overalls": [
    "Los jardineros",
    "overalls"
+  ],
+  "habia::there-was-haber": [
+   "Había",
+   "there was / there were (haber, imperfect)"
+  ],
+  "avanzada::advanced": [
+   "Avanzado/a",
+   "advanced"
+  ],
+  "extendar::to-extend": [
+   "Extender",
+   "to extend"
+  ],
+  "a-traves-de::by-through": [
+   "A través de",
+   "through / by (a traves de internet) (synonym to por)"
+  ],
+  "immenso::immense-vast": [
+   "Inmenso/a",
+   "immense / vast"
+  ],
+  "imperio::empire": [
+   "El imperio",
+   "empire"
+  ],
+  "encajarse::to-fit-like-stones-fitting-perfectly": [
+   "Encajar",
+   "to fit (like stones fitting perfectly)"
+  ],
+  "adornar::to-decorate": [
+   "Adornar",
+   "to decorate (things or people)"
+  ],
+  "ornamentos::ornaments": [
+   "Los ornamentos",
+   "ornaments"
+  ],
+  "quechua::the-language-of-the-indigenous-of-the-andes": [
+   "Quechua",
+   "indigenous language in south america"
+  ],
+  "cincinnati-esta-situada-a-una-hora-y-media-de-columbus::cincinnati-is-located-an-hour-and-a-half-from-columbus": [
+   "Cincinnati está situada a una hora y media de Columbus",
+   "Cincinnati is located an hour and a half from Columbus"
+  ],
+  "estar-despejado::clear-skies": [
+   "Estar despejado",
+   "to be clear (skies)"
+  ],
+  "tener-que-inf::to-have-to-do-something": [
+   "Tener que + infinitivo",
+   "to have to do something"
+  ],
+  "en-aquel-tiempo::in-that-time": [
+   "En aquel tiempo",
+   "back then / at that time"
+  ],
+  "epoca::time": [
+   "La época",
+   "era / time period"
+  ],
+  "poco-s-poca-s::few": [
+   "Poco(s) / poca(s)",
+   "few"
+  ],
+  "un-aula::classroom": [
+   "El aula",
+   "classroom"
+  ],
+  "ancho::wide": [
+   "Ancho/a",
+   "wide / baggy"
+  ],
+  "adnornar::to-decorate-things-or-people": [
+   "Adornar",
+   "to decorate (things or people)"
+  ],
+  "atardecer-puesta-del-sol::sunset": [
+   "Atardecer / puesta del sol",
+   "sunset"
   ]
  },
  "note_pairs": [

@@ -626,6 +626,17 @@
     "Gustar -> Gustaba, Gustaban",
     "Estar (reg) -> estaba, estabas, estaba, estabamos, estaban"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "notes": []
+  },
+  {
+   "date": "2026-12-06",
+   "notes": [
+    "Anoche, estaba a punto tocar la guitarra, pero pensé que es mejor hacer primero mi tarea - Last night, I was about to play guitar, but I thought it would be better to do my homework first",
+    "Estar de punto - About to do something (rarely use past tense, mostly imperfect because describing something"
+   ]
   }
  ],
  "cards": [
@@ -12814,6 +12825,234 @@
    "spanish": "Los jardineros",
    "english": "overalls",
    "lesson": "2026-11-25"
+  },
+  {
+   "id": "2026-12-03_habia",
+   "spanish": "Había",
+   "english": "there was / there were (haber, imperfect)",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_soplar",
+   "spanish": "Soplar",
+   "english": "to blow",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_avanzado-a",
+   "spanish": "Avanzado/a",
+   "english": "advanced",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_extender",
+   "spanish": "Extender",
+   "english": "to extend",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_a-lo-largo-de",
+   "spanish": "A lo largo de",
+   "english": "along [something]",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_inmenso-a",
+   "spanish": "Inmenso/a",
+   "english": "immense / vast",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_el-imperio",
+   "spanish": "El imperio",
+   "english": "empire",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_encajar",
+   "spanish": "Encajar",
+   "english": "to fit (like stones fitting perfectly)",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_insertar",
+   "spanish": "Insertar",
+   "english": "to insert",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_adornar",
+   "spanish": "Adornar",
+   "english": "to decorate (things or people)",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_los-ornamentos",
+   "spanish": "Los ornamentos",
+   "english": "ornaments",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_las-lagrimas",
+   "spanish": "Las lágrimas",
+   "english": "tears",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_brillar",
+   "spanish": "Brillar",
+   "english": "to shine",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_esta-situado-a",
+   "spanish": "Está situado/a",
+   "english": "is located",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_cincinnati-esta-situada-a-una-hora-y-media-de-columbus",
+   "spanish": "Cincinnati está situada a una hora y media de Columbus",
+   "english": "Cincinnati is located an hour and a half from Columbus",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_estar-despejado",
+   "spanish": "Estar despejado",
+   "english": "to be clear (skies)",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03_por-todas-partes",
+   "spanish": "Por todas partes",
+   "english": "everywhere",
+   "lesson": "2026-12-03"
+  },
+  {
+   "id": "2026-12-06_tener-que-infinitivo",
+   "spanish": "Tener que + infinitivo",
+   "english": "to have to do something",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_en-aquel-tiempo",
+   "spanish": "En aquel tiempo",
+   "english": "back then / at that time",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_la-epoca",
+   "spanish": "La época",
+   "english": "era / time period",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_este-m-esta-f",
+   "spanish": "Este (m) / esta (f)",
+   "english": "this",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_ese-m-esa-f",
+   "spanish": "Ese (m) / esa (f)",
+   "english": "that",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_aquel-m-aquella-f",
+   "spanish": "Aquel (m) / aquella (f)",
+   "english": "that (much further)",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_poco-s-poca-s",
+   "spanish": "Poco(s) / poca(s)",
+   "english": "few",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_un-poco",
+   "spanish": "Un poco",
+   "english": "a little",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_repasar",
+   "spanish": "Repasar",
+   "english": "to review",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_desde-tiempo",
+   "spanish": "Desde + tiempo",
+   "english": "since [tiempo]",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_desde-que-verb",
+   "spanish": "Desde que + verb",
+   "english": "since something happened",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_el-concurso",
+   "spanish": "El concurso",
+   "english": "contest",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_una-orquesta",
+   "spanish": "Una orquesta",
+   "english": "orchestra",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_ensayar",
+   "spanish": "Ensayar",
+   "english": "to rehearse",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_estrecho",
+   "spanish": "Estrecho",
+   "english": "narrow",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_los-puentes",
+   "spanish": "Los puentes",
+   "english": "bridges",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_especie-de",
+   "spanish": "Especie de",
+   "english": "kind of / sort of / similar",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_la-especie",
+   "spanish": "La especie",
+   "english": "the species",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_decorar",
+   "spanish": "Decorar",
+   "english": "to decorate (things not people)",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_amanecer-salida-del-sol",
+   "spanish": "Amanecer / salida del sol",
+   "english": "sunrise",
+   "lesson": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06_atardecer-puesta-del-sol",
+   "spanish": "Atardecer / puesta del sol",
+   "english": "sunset",
+   "lesson": "2026-12-06"
   }
  ]
 }
